@@ -6,6 +6,7 @@ After=network.target
 Type=simple
 User=root
 WorkingDirectory=/root/hamesjan
+Environment=HOST=127.0.0.1
 ExecStart=/usr/local/bin/node /root/hamesjan/build/index.js
 Restart=on-failure
 RestartSec=5
