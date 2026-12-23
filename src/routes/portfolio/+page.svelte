@@ -3,6 +3,13 @@
   // original demo gifs)
   const projects = [
     {
+      media: { type: 'img', src: '/imgs/gardenrenoir.webp', w: 800, h: 600 },
+      title: 'gardenrenoir.com',
+      href: 'https://gardenrenoir.com',
+      tech: 'SvelteKit, SQLite, Stripe',
+      body: 'A website for fine art lovers. Buy posters here!'
+    },
+    {
       media: { type: 'img', src: '/imgs/triproutemap.webp', w: 800, h: 630 },
       title: 'triproutemap.com',
       href: 'https://triproutemap.com',
@@ -107,9 +114,7 @@
       <p class="links">
         <a href="mailto:james1023417@gmail.com">Email</a> /
         <a href="/JamesHanResume.pdf">Resume</a> /
-        <a href="/bio.txt">Bio</a> /
-        <a href="https://github.com/hamesjan/">Github</a> /
-        <a href="/portfolio/fish">Fish</a>
+        <a href="https://github.com/hamesjan/">Github</a>
       </p>
     </div>
   </section>
